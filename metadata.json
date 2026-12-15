@@ -1,0 +1,6 @@
+{
+  "name": "B36 Defense",
+  "description": "Arena de defesa estratégica contínua com evolução progressiva de campeões, desbloqueio de passivas e habilidades por nível, equipamentos e ondas de monstros.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
